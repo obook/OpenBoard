@@ -25,8 +25,8 @@ Amont :
 - [ ] #1512 et #1632 : essayer le mode bureau, puis X11 ;
 - [ ] reporter la seconde des deux qui sera fusionnée, elles sont en conflit
       dans `UBDisplayManager.cpp` ;
-- [ ] proposer les traductions françaises des formes pour la #1541, qui n'en
-      apporte pas ;
+- [x] proposer les traductions françaises des formes à l'auteur de la #1541 :
+      [letsfindaway#256](https://github.com/letsfindaway/OpenBoard/pull/256) ;
 - [ ] compiler la 1.7.8rc, l'utiliser et signaler les défauts ;
 - [ ] signaler la palette de style plus large que les 5 couleurs, si le
       défaut se confirme sur `dev`.
