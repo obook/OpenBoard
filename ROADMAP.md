@@ -1,6 +1,6 @@
 # Feuille de route
 
-État au 31 décembre 2026.
+État au 1er janvier 2027.
 
 Ce dépôt est un fork d'OpenBoard-org/OpenBoard. Il propose la version stable
 amont 1.7.7 avec l'ouverture de la fenêtre principale sur l'écran sous le
@@ -27,6 +27,10 @@ Amont :
       dans `UBDisplayManager.cpp` ;
 - [x] proposer les traductions françaises des formes à l'auteur de la #1541 :
       [letsfindaway#256](https://github.com/letsfindaway/OpenBoard/pull/256) ;
+- [ ] liste des écrans vidée avec trois moniteurs sous X11 : suivre la réponse
+      de bruening-bw dans
+      [letsfindaway#242](https://github.com/letsfindaway/OpenBoard/issues/242#issuecomment-8272271305),
+      le lien avec les réglages de grille n'est pas reproduit ;
 - [ ] compiler la 1.7.8rc, l'utiliser et signaler les défauts ;
 - [ ] signaler la palette de style plus large que les 5 couleurs, si le
       défaut se confirme sur `dev`.
@@ -73,6 +77,10 @@ Les branches des PR amont partent de `dev` (format 4.9.0).
 - Les builds de `dev` convertissent au format 4.9.0 tout document qu'ils
   ouvrent. Seule la 1.7.7 officielle sait le reconvertir. Le projet ne publie
   donc aucun binaire basé sur `dev`.
+- Avec trois moniteurs, rebrancher le deuxième peut vider la liste des écrans.
+  `dev` et la 1.7.8 attendent 3 secondes avant de relire les écrans, ce qui
+  corrige le défaut (vérifié sur `dev` seulement). `shapes-1.7` n'a pas ce
+  délai : défaut probable, non vérifié.
 - `shapes-1.7` écrit depuis le 12 octobre un format de formes différent de
   celui de `v1.7.7-shapes.2`, incompatible avec les documents antérieurs.
 
