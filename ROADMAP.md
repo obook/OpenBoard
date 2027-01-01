@@ -27,10 +27,14 @@ Amont :
       dans `UBDisplayManager.cpp` ;
 - [x] proposer les traductions françaises des formes à l'auteur de la #1541 :
       [letsfindaway#256](https://github.com/letsfindaway/OpenBoard/pull/256) ;
-- [ ] liste des écrans vidée avec trois moniteurs sous X11 : suivre la réponse
-      de bruening-bw dans
-      [letsfindaway#242](https://github.com/letsfindaway/OpenBoard/issues/242#issuecomment-8272271305),
-      le lien avec les réglages de grille n'est pas reproduit ;
+- [x] liste des écrans vidée avec trois moniteurs sous X11 : corrigé dans `dev`,
+      confirmé par bruening-bw dans
+      [letsfindaway#242](https://github.com/letsfindaway/OpenBoard/issues/242#issuecomment-8283514435),
+      le lien avec les réglages de grille reste inexpliqué ;
+- [ ] taille de la grille perdue : suivre
+      [#905](https://github.com/OpenBoard-org/OpenBoard/issues/905) et les PR
+      [#712](https://github.com/OpenBoard-org/OpenBoard/pull/712) et
+      [#894](https://github.com/OpenBoard-org/OpenBoard/pull/894) ;
 - [ ] compiler la 1.7.8rc, l'utiliser et signaler les défauts ;
 - [ ] signaler la palette de style plus large que les 5 couleurs, si le
       défaut se confirme sur `dev`.
